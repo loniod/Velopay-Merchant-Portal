@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeloPay — Merchant Settlement Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="kicker">VELOPAY FINTECH · MERCHANT SETTLEMENT PORTAL</span>
+        <span class="status-chip"><span class="live-dot"></span> Git Tracked</span>
+      </div>
+      <h1 id="merchant-title">Merchant: [UPDATE YOUR NAME HERE]</h1>
+      <p class="lead">Track instant merchant payouts, settlement fees, and team Pull Request releases cleanly via Git &amp; GitHub.</p>
+    </header>
+
+    <section class="grid">
+      <div class="metric-card accent-card">
+        <span class="metric-label">Settlement Fee</span>
+        <span class="metric-value" id="fee-display">1.5%</span>
+        <span class="metric-note">Updated via feature branch</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">Payout Currency</span>
+        <span class="metric-value" id="currency-display">NGN (₦)</span>
+        <span class="metric-note">Instant local settlement</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">Total Settled</span>
+        <span class="metric-value" id="settled-total">₦250,000</span>
+        <span class="metric-note">Cumulative merchant balance</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Run Merchant Payout Batch</h2>
+          <p class="hint">Simulates a ₦50,000 checkout minus VeloPay's configured settlement fee.</p>
+        </div>
+        <button id="settle-btn" type="button">⚡ Process ₦50,000 Settlement</button>
+      </div>
+
+      <div class="terminal-wrap">
+        <div class="terminal-head">
+          <span class="t-dot t-red"></span>
+          <span class="t-dot t-amber"></span>
+          <span class="t-dot t-green"></span>
+          <span class="t-label">settlement-engine.log</span>
+        </div>
+        <div id="batch-log" class="batch-log">
+          <div class="log-item"><span class="ok">[SETTLED]</span> Batch #101 — Gross: ₦250,000 | Status: Completed</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="release-pill" id="release-tag">Release: v1.0.0</span>
+      <span>10Alytics DevOps Engineering · Week 5 Assignment</span>
+    </footer>
+  </div>
+  <script src="settlement.js"></script>
+</body>
+</html>

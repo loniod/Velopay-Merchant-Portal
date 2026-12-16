@@ -1,0 +1,289 @@
+/* =========================================================
+   VeloPay Merchant Settlement Portal — Clean Fintech CSS
+   10Alytics Brand Palette: Charcoal (#14161a) & Orange (#ea580c)
+   ========================================================= */
+:root {
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --dark: #14161a;
+  --dark-soft: #1e222b;
+  --orange: #ea580c;
+  --orange-hover: #c2410c;
+  --green: #16a34a;
+  --code-green: #4ade80;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Roboto, -apple-system, sans-serif;
+  background: var(--bg);
+  background-image: radial-gradient(circle at top right, rgba(234, 88, 12, 0.08), transparent 40%);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 44px 18px;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(135deg, var(--dark) 0%, #1f2430 100%);
+  color: #ffffff;
+  border-left: 6px solid var(--orange);
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 22px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.16);
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: #fb923c;
+}
+
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #bbf7d0;
+  background: rgba(22, 163, 74, 0.2);
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--code-green);
+}
+
+.hero h1 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  margin-bottom: 8px;
+}
+
+.lead {
+  color: #cbd5e1;
+  font-size: 14.5px;
+  max-width: 640px;
+}
+
+/* Metric Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.metric-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.09);
+}
+
+.accent-card {
+  border-top: 4px solid var(--orange);
+}
+
+.metric-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.metric-value {
+  display: block;
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.metric-note {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Payout Panel */
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 26px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.panel h2 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+button {
+  background: linear-gradient(135deg, var(--orange), #f97316);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(234, 88, 12, 0.3);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: var(--orange-hover);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Terminal Log Box */
+.terminal-wrap {
+  background: var(--dark);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #262c3a;
+}
+
+.terminal-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--dark-soft);
+  padding: 9px 14px;
+  border-bottom: 1px solid #262c3a;
+}
+
+.t-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.t-red { background: #ef4444; }
+.t-amber { background: #f59e0b; }
+.t-green { background: #22c55e; }
+
+.t-label {
+  margin-left: 8px;
+  font-family: Consolas, monospace;
+  font-size: 11.5px;
+  color: #94a3b8;
+}
+
+.batch-log {
+  padding: 16px;
+  font-family: Consolas, monospace;
+  font-size: 13px;
+  color: #e2e8f0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.log-item {
+  padding: 6px 0;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.14);
+}
+
+.log-item:last-child {
+  border-bottom: none;
+}
+
+.ok {
+  color: var(--code-green);
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 12.5px;
+  padding: 0 4px;
+}
+
+.release-pill {
+  font-family: Consolas, monospace;
+  font-weight: 700;
+  color: var(--orange);
+  background: rgba(234, 88, 12, 0.12);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 680px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 24px;
+  }
+}
