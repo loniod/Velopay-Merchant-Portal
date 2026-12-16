@@ -1,3 +1,1 @@
-# Add secret and log ignore rules below during Part 1 of your assignment!
-.DS_Store
-Thumbs.db
+*log
