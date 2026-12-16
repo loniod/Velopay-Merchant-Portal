@@ -3,8 +3,8 @@
 Starter codebase for **10Alytics DevOps Module 2, Week 5 Assignment**.
 
 ## Engineer Details
-- **Owner:** [Replace with your full name]
-- **Cohort:** 10Alytics DevOps Engineering
+- **Owner:** Oluwaloni Odunuga
+- **Cohort:** 10Alytics November
 - **Status:** Initial Starter Version (v1.0.0)
 
 ## Local Usage
