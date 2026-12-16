@@ -3,10 +3,10 @@
 // =====================================================
 const MERCHANT_NAME = "[UPDATE YOUR NAME HERE]";
 const SETTLEMENT_FEE_PERCENT = 1.5; // Task: update this on a feature branch!
-const RELEASE_VERSION = "v1.0.0";
+const RELEASE_VERSION = "v1.1.0";
 
 let batchNumber = 101;
-let totalSettled = 250000;
+let totalSettled = 500000;
 
 document.getElementById("merchant-title").textContent = `Merchant: ${MERCHANT_NAME}`;
 document.getElementById("fee-display").textContent = `${SETTLEMENT_FEE_PERCENT}%`;

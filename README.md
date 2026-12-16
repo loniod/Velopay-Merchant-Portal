@@ -17,3 +17,4 @@ Open `index.html` in your browser to simulate merchant settlement payouts.
 - [ ] Ship feature updates via Branch + Pull Request + Branch Deletion
 - [ ] Invite Facilitator as Collaborator and merge their Pull Request
 # Velopay-Merchant-Portal
+# V1.1.0
